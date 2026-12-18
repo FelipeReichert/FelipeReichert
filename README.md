@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hola a todos, Soy Felipe Reichert
+
+Ingeniero informático en Valdivia, Chile.
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,vue,vite,nodejs,mysql,windows)](https://skillicons.dev)
+
+- Avanzando Actualmente en: sitio web para un estudio de arquitectura
+- Aprendiendo: Vue, nodeJS, despliegue en Cloudflare, NestJS,
+- Contacto: [LinkedIn](https://www.linkedin.com/in/felipe-reichert-godoy-116850295/)
 
 <!--
 **FelipeReichert/FelipeReichert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
