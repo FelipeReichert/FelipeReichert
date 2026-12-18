@@ -2,7 +2,11 @@
 
 Ingeniero informático en Valdivia, Chile.
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,vue,vite,nodejs,mysql,windows)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,html,css,vue,vite,nodejs,mysql,windows" />
+  </a>
+</p>
 
 - Avanzando Actualmente en: sitio web para un estudio de arquitectura
 - Aprendiendo: Vue, nodeJS, despliegue en Cloudflare, NestJS,
